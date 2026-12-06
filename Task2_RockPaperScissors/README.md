@@ -17,13 +17,15 @@ A Python-based Rock Paper Scissors game developed as part of my CodSoft Python P
 
 ## How to Run
 
-  **CLI Version**
-    python rock_paper_scissors.py
+ **CLI Version**
+```bash
+python rock_paper_scissors.py
+```
 
-
-  **GUI Version**
-    python rock_paper_scissors_gui.py
-
+**GUI Version**
+```bash
+python rock_paper_scissors_gui.py
+```
 
 ## Developer
 Gayathri
