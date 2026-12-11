@@ -25,7 +25,7 @@ How to Run
 2. Open the project folder.
 3. Run the Python file:
 
-python contact_book.py
+python ContactBook_gui.py
 
 Purpose
 
