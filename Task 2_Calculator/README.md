@@ -35,11 +35,10 @@ Features
 
  Project Structure
 
-Calculator/
-│
-├── calculator_cli.py
-├── calculator_gui.py
-└── README.md
+Calculator
+
+calculator_cli.py
+calculator_gui.py.              README.md
 
  How to Run
 
